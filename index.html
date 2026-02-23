@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CyberGuard CTF | The Lost Report</title>
+  <style>
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: #0b1220;
+      color:#e8eefc;
+      display:flex;
+      min-height:100vh;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+    }
+    .card{
+      width:min(820px, 100%);
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 18px;
+      padding: 26px 22px;
+      box-shadow: 0 18px 60px rgba(0,0,0,0.35);
+    }
+    .top{
+      display:flex;
+      gap:14px;
+      align-items:center;
+      justify-content:space-between;
+      flex-wrap:wrap;
+      margin-bottom:14px;
+    }
+    .badge{
+      display:inline-flex;
+      gap:10px;
+      align-items:center;
+      padding:8px 12px;
+      border-radius: 999px;
+      background: rgba(70,130,255,0.14);
+      border: 1px solid rgba(70,130,255,0.30);
+      font-weight: 600;
+    }
+    .badge span{
+      opacity:0.9;
+      font-weight:500;
+    }
+    h1{
+      margin: 10px 0 6px;
+      font-size: 26px;
+      letter-spacing: 0.2px;
+    }
+    p{
+      margin: 10px 0;
+      line-height: 1.85;
+      color: rgba(232,238,252,0.92);
+      font-size: 15.5px;
+    }
+    .hint{
+      margin-top: 16px;
+      padding: 14px 14px;
+      border-radius: 14px;
+      background: rgba(255,255,255,0.06);
+      border: 1px dashed rgba(255,255,255,0.18);
+    }
+    .footer{
+      margin-top: 18px;
+      display:flex;
+      justify-content:space-between;
+      flex-wrap:wrap;
+      gap:10px;
+      opacity:0.85;
+      font-size: 13px;
+    }
+    code{
+      background: rgba(0,0,0,0.25);
+      padding: 2px 6px;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.12);
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card">
+    <div class="top">
+      <div class="badge">🛡️ CyberGuard <span>| CTF Challenge</span></div>
+      <div class="badge">⏱️ وقتك محدود… شد حيلك</div>
+    </div>
+
+    <h1>تحدّي: التقرير الضايع (The Lost Report)</h1>
+
+    <p>
+      هلا 👋<br>
+      فيه تقرير حسّاس انرفع على الموقع بطريقة “مو مباشرة”، ومطلوب منك تلقاه وتجمع الأدلة خطوة بخطوة.
+    </p>
+
+    <p>
+      التحدي مناسب للمبتدئين، وبيمرّ معك على 3 مراحل بسيطة:
+      <br>
+      <code>Web</code> ثم <code>Forensics</code> ثم <code>Crypto</code>
+    </p>
+
+    <div class="hint">
+      <p style="margin:0;">
+        💡 تلميح صغير: لا تثق بالمحتوى اللي تشوفه قدامك بس… أحيانًا “السر” يكون ورا الكواليس 😉
+      </p>
+    </div>
+
+    <!-- ملاحظة: ترى ما فيه شي هنا... صح؟ -->
+    <!-- CyberGuard says: check this image: /assets/report.png -->
+
+    <div class="footer">
+      <div>© CyberGuard Club</div>
+      <div>إذا علقت: جرّب <code>View Page Source</code> أو <code>F12</code></div>
+    </div>
+  </main>
+</body>
+</html>
